@@ -81,12 +81,13 @@ const Hero = () => {
           {/* Right Column - Profile Image */}
           <div className="flex justify-center md:justify-end">
             <div className="relative group">
-              <div className="absolute -inset-4 bg-gradient-to-r from-blue-500 to-slate-600 rounded-2xl opacity-20 group-hover:opacity-30 blur-xl transition-opacity"></div>
-              <div className="relative w-72 h-72 sm:w-80 sm:h-80 lg:w-96 lg:h-96 rounded-2xl overflow-hidden shadow-2xl border-4 border-white">
+              <div className="absolute -inset-6 bg-gradient-to-br from-blue-500/20 to-slate-600/20 rounded-full blur-2xl group-hover:blur-3xl transition-all duration-500"></div>
+              <div className="relative w-72 h-72 sm:w-80 sm:h-80 lg:w-96 lg:h-96 rounded-full overflow-hidden shadow-xl">
                 <img
                   src={profileData.profileImage}
                   alt={profileData.name}
-                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  className="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-110"
+                  style={{ objectPosition: 'center 20%' }}
                 />
               </div>
             </div>
