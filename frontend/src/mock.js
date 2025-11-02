@@ -4,12 +4,12 @@ export const profileData = {
   name: "Alvian Zaqia Nurdin",
   title: "Production Planning & Data Management Specialist",
   tagline: "Driving operational excellence through precise planning and data-driven insights",
-  email: "alvian.nurdin@email.com",
-  phone: "+62 812-3456-7890",
-  linkedin: "https://linkedin.com/in/alvian-nurdin",
+  email: "zaqianurdinalvian@gmail.com",
+  phone: "0831-9398-6045",
+  linkedin: "https://www.linkedin.com/in/alvian-zaqia-nurdin-1649aa242?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
   github: "https://github.com/alvian-nurdin",
-  location: "Jakarta, Indonesia",
-  profileImage: "https://customer-assets.emergentagent.com/job_alvian-pro-site/artifacts/p8y5ij5w_IMG_0308%20%281%29.jpg",
+  location: "Cikarang, Indonesia",
+  profileImage: "https://customer-assets.emergentagent.com/job_alvian-pro-site/artifacts/kwzifpx0_GROW%20YOUR%20START-UP_20251102_102423_0000.png",
   resumeUrl: "/resume.pdf"
 };
 
